@@ -14,6 +14,9 @@
   </picture>
 </p>
 
+## My work in this fork
+
+I am using the RealWorld spec to build and test a Medium-style API. My focus is the Python FastAPI backend: login, articles, and comments, with tests for login and creating an article. I will add my implementation notes here as I build it.
 <br/>
 
 ### See how [_the exact same_ Medium.com clone](https://demo.realworld.show) is built using different [frontends](https://codebase.show/projects/realworld?category=frontend) and [backends](https://codebase.show/projects/realworld?category=backend)
